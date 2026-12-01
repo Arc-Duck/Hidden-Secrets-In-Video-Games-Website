@@ -1,0 +1,36 @@
+body {
+    color: #ffffffa1;
+    font-size: 20px;
+    font-family: "DM Sans", sans-serif;
+    background-color: darkgray;
+}
+
+.HomeBody {
+    background-image: url("images/Home-Background.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.BoxesBody{
+    background-image: url("images/BreakableBoxes.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.HoleBody{
+    background-image: url("images/Pokemon-Hole-In-Wall.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.textbox {
+    background-color: rgba(0, 0, 0, 0.62);
+    padding: 10px;
+}
+
+a:visited {
+    color: blue;
+}
