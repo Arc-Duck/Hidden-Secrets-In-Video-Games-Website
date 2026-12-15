@@ -6,7 +6,7 @@ body {
 }
 
 .HomeBody {
-    background-image: url("images/Home-Background.avif");
+    background-image: url("images/kyogre-underwater-background.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -20,7 +20,7 @@ body {
 }
 
 .HoleBody {
-    background-image: url("images/Pokemon-Hole-In-Wall.jpg");
+    background-image: url("images/omega-ruby-and-alpha-sapphire-background-image.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
