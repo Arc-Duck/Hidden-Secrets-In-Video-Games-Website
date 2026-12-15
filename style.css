@@ -9,21 +9,28 @@ body {
     background-image: url("images/kyogre-underwater-background.jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
-.BoxesBody {
-    background-image: url("images/BreakableBoxes.jpg");
+.HoennBody {
+    background-image: url("images/hoenn-map.png");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
-.HoleBody {
+.StarterBody {
+    background-image: url("images/pokemon-forest-backround.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.MegaEvoBody {
     background-image: url("images/omega-ruby-and-alpha-sapphire-background-image.webp");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 .textbox {
